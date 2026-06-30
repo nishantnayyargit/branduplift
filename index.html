@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrandLift IQ — Brand Uplift Intelligence Platform</title>
+  <meta name="description" content="A world-class brand uplift intelligence platform with curated global marketing case studies and a quantitative brand uplift scoring engine.">
+  <meta property="og:title" content="BrandLift IQ — Brand Uplift Intelligence Platform">
+  <meta property="og:description" content="30+ iconic marketing case studies. 14-signal brand uplift scoring. Full tech stack integration.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav id="app-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo-icon">📊</span>
+        <span class="nav-logo-text">BrandLift<span class="gradient-text">IQ</span></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#case-studies" class="nav-link" data-section="case-studies">Case Studies</a>
+        <a href="#uplift-calculator" class="nav-link" data-section="uplift-calculator">Uplift Calculator</a>
+        <a href="#integration-hub" class="nav-link" data-section="integration-hub">Integrations</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="hero">
+      <canvas id="hero-particles"></canvas>
+      <div class="hero-content">
+        <div class="hero-badge">🚀 Brand Intelligence Platform</div>
+        <h1 class="hero-title">
+          Measure Your <span class="gradient-text">Brand Uplift</span><br>With Precision
+        </h1>
+        <p class="hero-subtitle">
+          Curated global marketing case studies &bull; Quantitative brand uplift scoring &bull; Full tech stack integration
+        </p>
+        <div class="hero-cta">
+          <a href="#case-studies" class="btn btn-primary">Explore Case Studies</a>
+          <a href="#uplift-calculator" class="btn btn-secondary">Calculate Uplift</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-number">30+</span>
+            <span class="hero-stat-label">Case Studies</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number">14</span>
+            <span class="hero-stat-label">Uplift Signals</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number">10+</span>
+            <span class="hero-stat-label">Integrations</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ CASE STUDIES ═══════════════ -->
+    <section id="case-studies">
+      <div class="container">
+        <div class="section-header fade-up">
+          <div class="section-badge">📚 Learning Library</div>
+          <h2 class="section-title">Global Marketing <span class="gradient-text">Case Studies</span></h2>
+          <p class="section-subtitle">The world's most impactful campaigns — successes, failures, turnarounds &amp; firsts</p>
+        </div>
+
+        <div class="case-controls fade-up">
+          <div class="filter-bar" id="filter-bar">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="brand">Brand</button>
+            <button class="filter-btn" data-category="pr">PR</button>
+            <button class="filter-btn" data-category="digital">Digital</button>
+            <button class="filter-btn" data-category="offline">Offline</button>
+            <button class="filter-btn" data-category="atl">ATL</button>
+            <button class="filter-btn" data-category="btl">BTL</button>
+            <button class="filter-btn" data-category="failure">Failures</button>
+            <button class="filter-btn" data-category="turnaround">Turnarounds</button>
+            <button class="filter-btn" data-category="first">Firsts</button>
+          </div>
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="text" id="case-search" placeholder="Search case studies..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="case-count fade-up">
+          <span id="case-count-text">Showing 30 case studies</span>
+        </div>
+
+        <div class="case-studies-grid fade-up" id="case-grid">
+          <!-- JS renders case study cards here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ UPLIFT CALCULATOR ═══════════════ -->
+    <section id="uplift-calculator">
+      <div class="container">
+        <div class="section-header fade-up">
+          <div class="section-badge">🎯 Scoring Engine</div>
+          <h2 class="section-title">Brand <span class="gradient-text">Uplift Identifier</span></h2>
+          <p class="section-subtitle">Input your brand's performance signals to compute a holistic uplift score (0–100)</p>
+        </div>
+
+        <div class="calc-container fade-up">
+          <div class="step-indicators">
+            <div class="step-indicator active" data-step="1">
+              <span class="step-number">1</span>
+              <span class="step-label">External Signals</span>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-indicator" data-step="2">
+              <span class="step-number">2</span>
+              <span class="step-label">Internal Signals</span>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-indicator" data-step="3">
+              <span class="step-number">3</span>
+              <span class="step-label">Results</span>
+            </div>
+          </div>
+
+          <!-- Step 1: External Signals -->
+          <div class="calc-step active" data-step="1">
+            <div class="step-header">
+              <h3 class="step-title">📡 External Signals</h3>
+              <p class="step-desc">How is your brand performing in the market?</p>
+            </div>
+            <div class="signals-grid" id="external-signals">
+              <!-- JS renders signal inputs -->
+            </div>
+            <div class="step-buttons">
+              <div></div>
+              <button class="btn btn-primary calc-next" data-next="2">Next: Internal Signals →</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Internal Signals -->
+          <div class="calc-step" data-step="2">
+            <div class="step-header">
+              <h3 class="step-title">🔄 Internal Signals</h3>
+              <p class="step-desc">How healthy is your customer ecosystem?</p>
+            </div>
+            <div class="signals-grid" id="internal-signals">
+              <!-- JS renders signal inputs -->
+            </div>
+            <div class="step-buttons">
+              <button class="btn btn-outline calc-prev" data-prev="1">← Back</button>
+              <button class="btn btn-primary btn-glow" id="calculate-btn">Calculate Brand Uplift ✨</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ RESULTS DASHBOARD ═══════════════ -->
+    <section id="results-dashboard">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">📈 Analysis</div>
+          <h2 class="section-title">Your Brand <span class="gradient-text">Uplift Score</span></h2>
+          <p class="section-subtitle" id="results-subtitle">Complete the calculator above to see your results</p>
+        </div>
+
+        <div class="results-empty" id="results-empty">
+          <div class="empty-icon">🎯</div>
+          <p>Input your signals in the calculator above and hit <strong>"Calculate Brand Uplift"</strong> to generate your score.</p>
+        </div>
+
+        <div class="results-content hidden" id="results-content">
+          <div class="results-top-row">
+            <div class="result-card glass-card score-card">
+              <h3 class="result-card-title">Overall Uplift Score</h3>
+              <div class="gauge-container">
+                <canvas id="score-gauge" width="280" height="200"></canvas>
+              </div>
+              <div class="score-display">
+                <span class="score-number" id="score-value">0</span>
+                <span class="score-max">/ 100</span>
+              </div>
+              <div class="score-label" id="score-label">—</div>
+            </div>
+
+            <div class="result-card glass-card radar-card">
+              <h3 class="result-card-title">Signal Strength Radar</h3>
+              <div class="radar-container">
+                <canvas id="radar-chart" width="380" height="340"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="breakdown-section">
+            <h3 class="breakdown-title">Signal Breakdown</h3>
+            <div class="breakdown-tabs">
+              <button class="breakdown-tab active" data-tab="external">External Signals</button>
+              <button class="breakdown-tab" data-tab="internal">Internal Signals</button>
+            </div>
+            <div class="breakdown-grid" id="breakdown-grid">
+              <!-- JS renders breakdown cards -->
+            </div>
+          </div>
+
+          <div class="recommendation-panel glass-card" id="recommendations">
+            <!-- JS renders recommendations -->
+          </div>
+
+          <div class="results-actions">
+            <button class="btn btn-outline" id="recalculate-btn">↺ Recalculate</button>
+            <button class="btn btn-primary" id="export-btn">Export Results 📄</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ INTEGRATION HUB ═══════════════ -->
+    <section id="integration-hub">
+      <div class="container">
+        <div class="section-header fade-up">
+          <div class="section-badge">🔌 Connect</div>
+          <h2 class="section-title">Integration <span class="gradient-text">Hub</span></h2>
+          <p class="section-subtitle">Connect your brand's tech stack for real-time uplift tracking</p>
+        </div>
+
+        <div class="integrations-grid fade-up" id="integrations-grid">
+          <!-- JS renders integration cards -->
+        </div>
+
+        <div class="integration-cta fade-up">
+          <div class="glass-card integration-cta-card">
+            <h3>Need a Custom Integration?</h3>
+            <p>Our API supports webhooks, REST, and GraphQL for seamless data flow from any system.</p>
+            <div class="integration-cta-buttons">
+              <button class="btn btn-primary">View API Docs</button>
+              <button class="btn btn-outline">Contact Us</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="nav-logo-icon">📊</span>
+          <span class="nav-logo-text">BrandLift<span class="gradient-text">IQ</span></span>
+          <p class="footer-tagline">Intelligence-driven brand uplift measurement for the modern marketer.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Platform</h4>
+          <a href="#case-studies">Case Studies</a>
+          <a href="#uplift-calculator">Uplift Calculator</a>
+          <a href="#integration-hub">Integrations</a>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <a href="#">API Documentation</a>
+          <a href="#">Methodology</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrandLift IQ. Built for marketers who measure what matters.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ CASE STUDY MODAL ═══════════════ -->
+  <div class="modal-overlay" id="case-modal">
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div id="modal-body">
+        <!-- JS renders modal content -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
